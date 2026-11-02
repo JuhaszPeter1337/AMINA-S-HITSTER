@@ -1,7 +1,7 @@
 import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
-url = "https://open.spotify.com/track/2iJuuzV8P9Yz0VSurttIV5?autoplay_ok=1"
+url = "https://open.spotify.com/track/4BggEwLhGfrbrl7JBhC8EC?autoplay_ok=1"
 
 # --------------------------------------------------
 # PRINT SETTINGS
@@ -222,7 +222,7 @@ draw.rectangle(
 # --------------------------------------------------
 
 canvas.save(
-    "../new_cards/front/will_i_am_Britney_Spears-Scream_&_Shout.png",
+    "../new_cards/front/Crazy_Town-Butterfly.png",
     dpi=(DPI, DPI)
 )
 

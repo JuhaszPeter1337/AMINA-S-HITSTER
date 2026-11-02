@@ -1,8 +1,8 @@
 from pathlib import Path
 from PIL import Image
 
-input_folder = Path("../test/front")
-output_folder = Path("../test/front_fixed")
+input_folder = Path("../new_cards/front")
+output_folder = Path("../new_cards_fixed/front")
 output_folder.mkdir(parents=True, exist_ok=True)
 
 # Separate scaling for horizontal and vertical directions
