@@ -30,6 +30,8 @@ Rules:
 - You earn 4 points if you identify two details correctly.
 - You earn 2 points if you identify one detail correctly.
 
-The first player to reach 25 points wins the game! Think you can handle the challenge? Don't be a brat – give it a try!
+The first player to reach 25 points wins the game!
+
+Think you can handle the challenge? Don't be a brat – give it a try!
 
 Copyright © XAERON
